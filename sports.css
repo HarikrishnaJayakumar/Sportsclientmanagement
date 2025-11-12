@@ -1,0 +1,414 @@
+* {
+    margin: 0;
+}
+
+.front {
+    width: 100%;
+    height: 800px;
+    background-image: url(pics/frontpage.jpg);
+    background-repeat: no-repeat;
+
+
+}
+
+.menubar {
+    width: 100%;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.537);
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo p {
+    padding-top: 7px;
+    padding-left: 20px;
+    font-size: larger;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bolder;
+}
+
+.rightbar {
+    display: flex;
+}
+
+.navbar li {
+    padding-left: 20px;
+    display: inline;
+}
+
+.navbar {
+    width: 550px;
+    padding-top: 40px;
+}
+
+.logbar {
+    padding-top: 20px;
+    padding-right: 40px;
+    padding-left: 10px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.logbar p {
+    font-weight: bolder;
+    padding-left: 5px;
+    padding-top: 18px;
+}
+
+.front-content {
+    background-color: rgba(0, 0, 0, 0.537);
+    width: 100%;
+    height: 729px;
+}
+
+/* .social-logos{
+    width: 30px;
+    height: 200px;
+} */
+
+.bigtext {
+    width: 800px;
+    padding-left: 150px;
+}
+
+.bigtext h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 120px;
+    line-height: 100px;
+    font-weight: bolder;
+}
+
+.bigtext p {
+    color: goldenrod;
+    font-size: 40px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+.started {
+    display: flex;
+    height: fit-content;
+}
+
+.getstarted {
+    width: 200px;
+    height: 50px;
+    font-weight: bold;
+    font-size: medium;
+}
+
+.about {
+    width: 100%;
+    height: 700px;
+    display: flex;
+}
+
+.labout {
+    background-color: brown;
+    width: 40%;
+    padding-top: 150px;
+    color: white;
+}
+
+.labout h1 {
+    font-size: 45px;
+    padding-left: 100px;
+}
+
+.labout p {
+    font-size: large;
+    line-height: 30px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+.rabout {
+    width: 70%;
+    height: 700px;
+    background-image: url(pics/aboutrunner.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.meet-team {
+    width: 100%;
+    height: fit-content;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.773);
+
+}
+
+.meet-team h1 {
+    font-size: 45px;
+    padding-left: 300px;
+
+}
+
+/* 
+.teamfull-cover {
+     background-color: rgba(0, 0, 0, 0.773);
+} */
+
+.team {
+    display: flex;
+
+}
+
+
+
+.lmeet {
+
+    text-align: center;
+
+}
+
+.lmeet h4,
+.rmeet h4 {
+    font-size: larger;
+}
+
+.lmeet p,
+.rmeet p {
+    font-size: large;
+    padding-left: 180px;
+    padding-right: 180px;
+    line-height: 30px;
+}
+
+
+.rmeet {
+
+    text-align: center;
+}
+
+.more {
+    display: flex;
+    height: fit-content;
+    padding-left: 250px;
+}
+
+.learnmore {
+    width: 200px;
+    height: 50px;
+    font-weight: bold;
+    font-size: medium;
+}
+
+.mindset {
+    width: 100%;
+    height: 850px;
+    background-color: rgba(0, 0, 0, 0.773);
+    display: flex;
+}
+
+.lmind {
+    width: 60%;
+    height: 850px;
+    background-image: url(pics/mindset.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.rmind {
+    padding-top: 120px;
+    height: 730px;
+    width: 40%;
+    background-color: rgba(199, 7, 7, 0.688);
+    text-align: center;
+
+}
+
+.rmind h4 {
+    font-size: larger;
+    color: white;
+    font-size: 25px;
+
+}
+
+.rmind h1 {
+    font-size: 60px;
+    color: goldenrod;
+
+}
+
+.rmind sup {
+    font-size: 25px;
+}
+
+.rmind p {
+    color: white;
+    font-size: 16px;
+
+}
+
+.mselect {
+    font-size: large;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 300px;
+    height: 50px;
+    background-color: goldenrod;
+    border-width: 0;
+
+}
+
+.rmind li {
+    height: 50px;
+    list-style: none;
+    font-size: large;
+    color: white;
+
+}
+
+.clients {
+    width: 100%;
+    height: 500px;
+    background-color: rgb(45, 46, 45);
+}
+
+.clients h1 {
+    font-weight: bold;
+    padding-top: 150px;
+    font-size: 45px;
+    padding-left: 300px;
+    color: white;
+}
+
+.crow {
+    width: 100%;
+    height: 120px;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.c1,
+.c2,
+.c3,
+.c4,
+.c5 {
+    width: 120px;
+    height: 120px;
+
+}
+
+.service {
+    width: 100%;
+    height: 650px;
+    background-color: rgb(90, 54, 58);
+}
+
+.service-head {
+    display: flex;
+    justify-content: space-around;
+    justify-content: space-evenly;
+}
+
+.service-title h1 {
+    font-weight: bold;
+    font-size: 45px;
+    color: white;
+}
+
+.service-btn {
+    display: flex;
+    height: fit-content;
+}
+
+.service-started {
+    width: 200px;
+    height: 50px;
+    font-weight: bold;
+    font-size: medium;
+    color: black;
+    background-color: goldenrod;
+    border-width: 0;
+}
+
+.srow {
+    display: flex;
+    justify-content: space-between;
+    justify-content: space-around;
+}
+
+.sc1,
+.sc2,
+.sc3,
+.sc4 {
+    width: 300px;
+    height: 300px;
+}
+
+.sc1 h3,
+.sc2 h3,
+.sc3 h3,
+.sc4 h3 {
+    font-size: 20px;
+    text-align: center;
+    color: white;
+}
+
+.testimonial {
+    width: 100%;
+    height: 600px;
+    background-image: url(pics/ajajs.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.middlecard {
+    width: 100%;
+    height: 600px;
+    background-color: rgba(45, 46, 45, 0.748);
+    display: flex;
+    justify-content: space-around;
+}
+
+.test-card {
+    width: 600px;
+    height: fit-content;
+    padding-top: 280px;
+    text-align: center;
+    color: white;
+}
+
+.test-card h4 {
+    font-size: 30px;
+}
+
+.test-card h5 {
+    font-size: 20px;
+}
+
+.location {
+    width: 100%;
+    height: 400px;
+}
+
+footer{
+    display: flex;
+    justify-content: space-evenly;
+    justify-content: space-around;
+    width: 100%;
+    height: 450px;
+    color: white;
+    background-color: black;
+}
+.social-logos{
+    display: flex;
+    padding-left: 20px;
+}
+
+.ft4 li{
+    line-height: 28px;
+}
+
+.booknow{
+     width: 140px;
+     height: 40px;
+     color: goldenrod;
+     background-color: black;
+     border-color: goldenrod;
+
+}
